@@ -1,16 +1,21 @@
-## Hi there 👋
+👨‍💻 Desenvolvedor Front-end  
 
-<!--
-**marcioduarte92/marcioduarte92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Desenvolvimento de interfaces modernas, responsivas e funcionais  
+📚 Aprendizado contínuo com foco em projetos reais  
+🏗️ Experiência em segurança eletrônica, com disciplina, agilidade e atenção aos detalhes  
 
-Here are some ideas to get you started:
+🚀 Stack  
+💻 HTML | CSS | JavaScript  
+🛠️ Git | GitHub | VS Code  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Em busca da primeira oportunidade como Desenvolvedor Front-end  
+
+🔗 LinkedIn: [Marcio Duarte](https://www.linkedin.com/in/marcio-kerly-mendes-duarte/)
+
+---
+
+## 🚀 Tecnologias
+
+![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black)
